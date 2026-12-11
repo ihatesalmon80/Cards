@@ -34,7 +34,7 @@ public class Card{
 	}
 	
 	/*setter
-	 * for points
+	 * f
 	 */
 	public void setPoints(int points) {
 		this.points = points;

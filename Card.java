@@ -6,7 +6,7 @@ public class Card{
 	
 	//constructor for each card
 	public Card(String csuit, String cvalue, int cpoints) {
-		suit = csuit;
+		suit = csuit; // setting instance variables to parameter values
 		value = cvalue;
 		points = cpoints;
 	}
